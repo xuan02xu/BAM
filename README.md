@@ -22,6 +22,10 @@ The friction model generally implemented in widely used simulators like MuJoCo o
   - Feetech STS3215
 - providing a simple API to use these models in MuJoCo CPU and MuJoCo Warp.
 
+## 🚀 使用步驟
+
+請見 [USAGE.md](USAGE.md)。
+
 ## 📖 Documentation
 
 Please refer to the [documentation](https://bam.readthedocs.io/en/latest/) for more details on how to use BAM and the provided friction models.
